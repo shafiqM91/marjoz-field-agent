@@ -3,7 +3,7 @@
 A phone app for sales agents who visit shops, restaurants and hotels. It replaces notebooks and scattered WhatsApp messages with one record of every customer, visit, order and payment.
 
 **Status:** in development. A first version is online for our own team.
-**My role:** co-founder. I design the workflows and direct the AI builder.
+**My role:** founder. I design the workflows and direct the AI builder.
 
 ## The problem
 
